@@ -134,9 +134,12 @@ A collection of libraries, tutorials, and other handy web development resources.
 ### Images
 **Source Sets**
 - https://dev.to/activenode/srcset-sizes-picture-media-what-you-might-not-have-known-31nf
-- 
+
 **Image Overlays**
 - https://codepen.io/sonawaneapekshit/pen/RwbmOgW
+
+**FPO Image**
+- [Placehold.io](https://placehold.co/)
 
 **Lists**
 - [Creative List Styling](https://web.dev/creative-list-styling)
