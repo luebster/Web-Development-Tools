@@ -83,6 +83,9 @@ A collection of libraries, tutorials, and other handy web development resources.
 **Pagination**
 - [Paged.js](https://www.pagedjs.org/)
 
+**Product Tours**
+- [driver.js](https://driverjs.com/)
+
 **Tags**
 - [Tagify](https://github.com/yairEO/tagify)
 
